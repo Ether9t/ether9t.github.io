@@ -25,7 +25,7 @@
         }
 
         .page h2 {
-            color: #444444;
+            color: var(--color-text-deeper);
             margin-bottom: 0.5em;
         }
 
@@ -35,6 +35,22 @@
             color: #555;
             margin-bottom: 1rem;
             letter-spacing: 0.007em;
+        }
+
+        .page p.total {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--color-text-deeper);
+            margin: 0 0 1.5rem;
+        }
+
+        .page .legend {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            font-size: 0.95rem;
+            line-height: 1.9;
+            color: #666;
         }
 
         @media (max-width: 768px) {
@@ -74,16 +90,18 @@
 
 <body>
     <nav>
-        <a href="../index.html" style="font-size: 1.5em; color: #2E2E2E; margin-left: 1em;">Ruizi Wang</a>
+        <a href="../index.html" style="font-size: 1.5em; color: var(--color-text-deeper); margin-left: 1em;">Ruizi Wang</a>
         <a href="https://github.com/ether9t" target="_blank" class="underline-animate">Projects</a>
     </nav>
 
     <div class="page">
-        <p class="intro">
-            Till May 29th, all results are out. Total: a0/i6(w1)/r15. <br>
-            (Date) is the data received interview emails; Date is the results date / interview date.
-        </p>
-        <img src="26FallSankey.png" alt="26FallSankey" class="center-img" style="width: 70%; margin-bottom: 10px;">
+        <p class="intro">Till May 29th, all results are out.</p>
+        <p class="total">Total: a0 / i6(w1) / r15</p>
+        <ul class="legend">
+            <li><strong>(Date)</strong>: the date I received the interview email</li>
+            <li><strong>Date</strong>: the results date / interview date</li>
+        </ul>
+        <img src="26FallSankey.png" alt="26FallSankey" class="center-img" style="width: 70%; margin: 2.5rem auto;">
         <div class="table-wrap">
             <table class="applications">
                 <thead>
@@ -230,6 +248,8 @@
             </table>
         </div>
     </div>
+    <a href="#" class="to-top" aria-label="Back to top" title="Back to top">&uarr;</a>
+    <script src="../pet/pet.js" defer></script>
 </body>
 
 </html>

@@ -6,14 +6,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ruizi Wang</title>
     <link rel="icon" href="images\False_PHD.png" type="image/png">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
     <nav>
-        <a href="index.html" style="font-size: 1.5em; color: #2E2E2E; margin-left: 1em;">Ruizi Wang</a>
+        <a href="index.html" style="font-size: 1.5em; color: var(--color-text-deeper); margin-left: 1em;">Ruizi Wang</a>
         <a href="https://github.com/ether9t" target="_blank" class="underline-animate">Projects</a>
         <!-- <a href="sub/pub.html" target="_blank" class="underline-animate">Publications</a> -->
     </nav>
@@ -22,7 +21,7 @@
         <div class="" id="home">
             <img src="images/photo.jpg" alt="Profile Photo" class="profile-image">
             <div class="profile-text" style="text-align: left;">
-                <h3 style="color: #444444;">
+                <h3>
                     Ruizi Wang
                     <span class="chinese-name">汪睿子</span>
                 </h3>
@@ -40,103 +39,143 @@
                 </p>
             </div>
         </div>
+        <div class="quick-links">
+            <a href="#about">About</a>
+            <a href="#news">News</a>
+            <a href="#pub">Publications</a>
+            <a href="#service">Service</a>
+            <a href="#life">Life</a>
+            <a href="#cat">Supporters</a>
+        </div>
     </div>
 
     <div class="main-content">
         <div class="" id="about">
-            <h2 style="color: #444444;">About</h2>
-            <p class="content-text">😊Hi, I'm a master student in Robotics at <a href="https://cse.umn.edu/mnri"
+            <h2>About</h2>
+            <p class="content-text">😊 Hi, I'm a master student in Robotics at <a href="https://cse.umn.edu/mnri"
                     target="_blank">University of Minnesota, Twin Cities</a>.
-                I'm a research assistant in the <a href="https://minnesotanlp.github.io/">Minnesota NLP group</a>
+                I'm also a research assistant in the <a href="https://minnesotanlp.github.io/">Minnesota NLP group</a>
                 and the <a href="https://qianwen.info/pages/lab_members/">Visual Intelligence Lab</a>,
                 advised by Prof. <a href="https://dykang.github.io/">Dongyeop Kang</a> and Prof. <a
                     href="https://qianwen.info/">Qianwen Wang</a>.</p>
 
-            <p class="content-text">💻My current research interest is Human-Computer Interaction(HCI).</p>
+            <p class="content-text">💻 My current research interest is Human-Computer Interaction(HCI).</p>
 
-            <p class="content-text">🤔Specifically, I am interested in:</p>
+            <p class="content-text">🤔 Specifically, I am interested in:</p>
             <ul class="content-text">
                 <li>
-                    <strong>Visualization</strong>:
+                    <strong class="highlight">Visualization</strong>:
                     Making things explainable, what you see is what you get.
                 </li>
                 <li>
-                    <strong>Human-AI Collaboration</strong>:
+                    <strong class="highlight">Human-AI Collaboration</strong>:
                     Studying how people interact with technology to reveal fundamental aspects of human cognition,
                     enabling the development of AI systems that better understand and respond to human needs.
                 </li>
                 <li>
-                    <strong>Social Computing</strong>:
+                    <strong class="highlight">Social Computing</strong>:
                     Understanding how technology shapes collective human behavior and designing systems that foster
                     collaboration and shared intelligence.
                 </li>
             </ul>
         </div>
         <div id="news">
-            <h2 style="color: #444444;">News</h2>
-            <p class="content-text">🎇(05/2026)My first publication! Principle-Centric Benchmark is accepted to ACL 2026
-                Workshop!</p>
+            <h2>News</h2>
+            <div class="news-box" tabindex="0">
+                <div class="content-text news-item">
+                    <span class="news-date">Dec, 2026</span>
+                    <span>🛠 <a href="https://arxiv.org/abs/2610.21109">Kolab</a> is accepted to ICLR 2027.</span>
+                </div>
+                <div class="content-text news-item">
+                    <span class="news-date">Dec, 2026</span>
+                    <span>🎉 InkPulse is accepted to ACM IUI 2027!</span>
+                </div>
+                <div class="content-text news-item">
+                    <span class="news-date">Sep, 2026</span>
+                    <span>🔍 New preprint on arXiv: <a href="https://arxiv.org/abs/2609.30588">Orchestrating GenAI for Interdisciplinary Research</a>.</span>
+                </div>
+                <div class="content-text news-item">
+                    <span class="news-date">May, 2026</span>
+                    <span>🎇 My first publication! Principle-Centric Benchmark is accepted to ACL 2026 Workshop!</span>
+                </div>
+            </div>
         </div>
         <div id="pub">
-            <h2 style="color: #444444;">Publications</h2>
-            <p class="content-text" style="margin: 0;">
-                <a href="https://minnesotanlp.github.io/principle_based_task_characterization/">From Rubrics to Recipe: Principle-Centric Benchmark for Evaluating Large Language Models</a>
-            </p>
-            <p class="content-text" style="margin: 0;">
-                Shirley Anugrah Hayati, <b>Ruizi Wang</b>, Dongyeop Kang <br>
-                ACL 2026 Workshop on Evaluation in Practice: Methodological Rigor, Sociotechnical Perspectives, &
-                Community Collaboration (EvalEval)
-            </p>
+            <h2>Publications</h2>
+            <div class="content-text pub-item">
+                <div class="pub-title"><a href="https://arxiv.org/abs/2610.21109">Kolab: Benchmarking Human-Agent Collaboration in Long-Horizon Workflows</a></div>
+                <div class="pub-authors">Shirley Anugrah Hayati, Patricia Anugrah Setiani, <b>Ruizi Wang</b>, Zhouyi Li, Khanh Chi Le, Young-Jun Lee, Dongyeop Kang</div>
+                <div class="pub-venue">International Conference on Learning Representations (ICLR 2027)</div>
+            </div>
+            <div class="content-text pub-item">
+                <div class="pub-title">InkPulse: From Situated Observations to Scalable Analysis of Human–AI Co-writing</div>
+                <div class="pub-authors"><b>Ruizi Wang</b>, Yuxin Chen, Peilin Li, Qian Yang, Qianwen Wang</div>
+                <div class="pub-venue">ACM Conference on Intelligent User Interfaces (IUI 2027)</div>
+            </div>
+            <div class="content-text pub-item">
+                <div class="pub-title"><a href="https://arxiv.org/abs/2609.30588">Orchestrating GenAI for Interdisciplinary Research</a></div>
+                <div class="pub-authors">Shirley Anugrah Hayati, Moyan Zhou, Patricia Anugrah Setiani, <b>Ruizi Wang</b>, Joseph Chee Chang, Dongyeop Kang</div>
+                <div class="pub-venue">arXiv preprint, 2026</div>
+            </div>
+            <div class="content-text pub-item">
+                <div class="pub-title"><a href="https://minnesotanlp.github.io/principle_based_task_characterization/">From Rubrics to Recipe: Principle-Centric Benchmark for Evaluating Large Language Models</a></div>
+                <div class="pub-authors">Shirley Anugrah Hayati, <b>Ruizi Wang</b>, Dongyeop Kang</div>
+                <div class="pub-venue">ACL 2026 Workshop on Evaluation in Practice: Methodological Rigor, Sociotechnical Perspectives, & Community Collaboration (EvalEval)</div>
+            </div>
         </div>
         <div class="" id="service">
-            <h2 style="color: #444444;">Service</h2>
-            <p class="content-text">❤️I dedicate time to volunteer translation work outside academia,
-                facilitating cross-cultural communication for non-profit initiatives.</p>
-            <p class="content-text">🥼Our translation group is now working on a unique series -
+            <h2>Service</h2>
+            <p class="content-text">❤️ I dedicate time to volunteer translation work outside academia,
+                facilitating cross-cultural communication for non profit initiatives.</p>
+            <p class="content-text">🥼 Our translation group is now working on a unique series -
                 <a href="https://www.youtube.com/playlist?list=PLBmriQSLAuRJvLNLhRBNso054qvpsqv3t">Therapist Plays Disco
                     Elysium</a>.
-                Explore <a href="https://www.bilibili.com/video/BV1Kw4m1y7wc/?spm_id_from=333.880.my_history.page.click"
+                <span class="highlight">Explore <a href="https://www.bilibili.com/video/BV1Kw4m1y7wc/?spm_id_from=333.880.my_history.page.click"
                     target="_blank">our work</a>
                 if you're interested in psychological interpretations of <a
-                    href="https://store.steampowered.com/app/632470/Disco_Elysium__The_Final_Cut/">Disco Elysium</a>,
+                    href="https://store.steampowered.com/app/632470/Disco_Elysium__The_Final_Cut/">Disco Elysium</a></span>,
                 a critically acclaimed game exploring trauma and human consciousness through surreal detective
                 noir(English with Chinese).
             </p>
-            <p class="content-text">🎮Here's <a
+            <p class="content-text">🎮 <span class="highlight">Here's <a
                     href="https://www.bilibili.com/video/BV1W84y1N72X/?spm_id_from=333.999.0.0" target="_blank">my
                     translation work</a>
-                about video games(English to Chinese).</p>
-            <p class="content-text">📖I'm currently studying Japanese and have passed the JLPT N4 level!</p>
+                about video games(English to Chinese).</span></p>
             <p class="content-text">
-                🎨Still trying to draw at least.
+                🎶 <span class="highlight">Come join our <a href="https://2humntc.github.io/website/" target="_blank">Touhou Club at the University of
+                    Minnesota</a>!</span> Newcomers are welcome.
+            </p>
+            <p class="content-text">📖 I'm currently studying Japanese and have passed the JLPT N4 level!</p>
+            <p class="content-text">
+                🎨 Still trying to draw at least.
                 <img src="images/Alice.gif" alt="Pixel">
             </p>
         </div>
         <div class="" id="life">
-            <h2 style="color: #444444;">Life</h2>
-            <p class="content-text">🎁My new year present! <s>I spend most of my other time playing video games. I've
+            <h2>Life</h2>
+            <p class="content-text">🎁 My new year present! <s>I spend most of my other time playing video games. I've
                     been waiting for the
                     release of Silksong for <strong>4</strong> years.</s></p>
-            <p class="content-text">😭Unfortunately I didn't get any offer this cycle. You can check here to
+            <p class="content-text">😭 Unfortunately I didn't get any offer this cycle. You can check here to
                 have <a href="sub/26u.html">an overview about admission decision timelines</a>. I will apply again next year anyway!
             </p>
-            <p class="content-text">💊The website's icon is False PHD from The Binding of Isaac, want to change it to
+            <p class="content-text">💊 The website's icon is False PHD from The Binding of Isaac, want to change it to
                 PHD if possible...</p>
         </div>
         <div class="" id="cat">
-            <h2 style="color: #444444;">Supporters</h2>
-            <p class="content-text">🐱Special thanks to my furry babies for their tremendous support! My degree belongs
+            <h2>Supporters</h2>
+            <p class="content-text">🐱 Special thanks to my furry babies for their tremendous support! My degree belongs
                 to them too.</p>
-            <p class="content-text">😸You can check more cats <a href="sub/cat.html">here</a>!</p>
+            <p class="content-text">😸 <span class="highlight">You can check more cats <a href="sub/cat.html">here</a>!</span></p>
             <div class="cat-gallery">
                 <div class="cat-item">
-                    <img src="images/my_love.jpg" alt="my love" class="cat-image">
+                    <img src="images/cats/my_love.jpg" alt="my love" class="cat-image">
                     <p>Avogadro<span class="chinese-name" style="position: relative; top: -0.095em;">阿伏</span></p>
                     <p class="cat-caption">A graduate student at the National Cat University, majoring in Human-Cat
                         Relationship Studies and Social Relations.</p>
                 </div>
                 <div class="cat-item">
-                    <img src="images/Reinhardt.png" alt="Reinhardt" class="cat-image">
+                    <img src="images/cats/Reinhardt.jpg" alt="Reinhardt" class="cat-image">
                     <p>Reinhardt<span class="chinese-name" style="position: relative; top: -0.19375em;">胖胖</span></p>
                     <p class="cat-caption">Actually never went to school. Unfortunately, can only demonstrate
                         intelligence when snacks are involved.</p>
@@ -144,9 +183,11 @@
             </div>
         </div>
         <footer>
-            ✉️Last updated on May 31st, 2026 - Feel free to contact me!!!
+            ✉️ Last updated on Dec 23rd, 2026 - Feel free to contact me!!!
         </footer>
     </div>
+    <a href="#" class="to-top" aria-label="Back to top" title="Back to top">&uarr;</a>
+    <script src="pet/pet.js" defer></script>
 </body>
 
 </html>
